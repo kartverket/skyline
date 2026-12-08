@@ -94,7 +94,6 @@ services:
     image: skyline
     build:
       context: .
-      dockerfile: local_testing/Dockerfile
     command: -d
     ports:
       - "5252:5252"

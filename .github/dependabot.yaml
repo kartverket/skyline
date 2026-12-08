@@ -8,6 +8,14 @@ updates:
       time: "12:30"
       timezone: "Europe/Oslo"
 
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "12:30"
+      timezone: "Europe/Oslo"
+
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
